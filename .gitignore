@@ -1,0 +1,32 @@
+# ==========================
+# Node (NestJS)
+# ==========================
+apps/api/node_modules
+apps/api/dist
+apps/api/.pnpm-store/**
+apps/api/.pnpm-store
+
+# ==========================
+# Python (FastAPI)
+# ==========================
+apps/ai/.venv
+apps/ai/.
+apps/ai/__pycache__
+**/__pycache__
+*.pyc
+
+# ==========================
+# Environment
+# ==========================
+.env
+
+# ==========================
+# Docker
+# ==========================
+postgres_data
+
+# ==========================
+# IDE
+# ==========================
+.vscode
+.idea
